@@ -1,0 +1,24 @@
+Shop Name: Tech Electro Suppliers
+Location: 123 Main St, Tech City, 560001
+Hours: Mon-Sat, 9 AM - 8 PM. Closed on Sundays.
+Contact: +91 99999 88888
+Email: support@techelectro.com
+
+Products:
+- Electrical wires (1.5mm, 2.5mm, 4mm)
+- Switches and Sockets (Generic and Branded)
+- LED Bulbs (9W, 12W, 18W)
+- Fans (Ceiling, Exhaust)
+- MCBs and Distribution Boards
+- Junction Boxes
+- Conduit Pipes
+
+Services:
+- Bulk orders for construction projects
+- Home delivery for orders above ₹5000
+- 7-day return policy for unused items with original packaging.
+
+Payment Methods:
+- Cash on Delivery
+- UPI (GPay, PhonePe)
+- Bank Transfer for bulk orders
