@@ -1,4 +1,4 @@
-# WhatsApp Webhook (Python + FastAPI)
+# Retail Agent (Python + FastAPI)
 
 A minimal Python project for a WhatsApp Cloud API webhook.
 
@@ -10,7 +10,7 @@ A minimal Python project for a WhatsApp Cloud API webhook.
 
 1.  **Clone/Open the project**
     ```bash
-    cd whatsapp-webhook
+    cd retail-agent
     ```
 
 2.  **Create a Virtual Environment**
